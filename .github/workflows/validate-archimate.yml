@@ -1,0 +1,40 @@
+name: Validate ArchiMate model
+
+on:
+  pull_request:
+    branches: [master]
+    types: [opened, reopened, synchronize, ready_for_review]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-archimate-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    if: github.event.pull_request.draft == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out pull request
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: .github/archimate-validator/package-lock.json
+
+      - name: Install pinned ArchiMate validator
+        run: npm ci --prefix .github/archimate-validator
+
+      - name: Test validator against template model
+        run: node --test .github/archimate-validator/validate-model.test.mjs
+
+      - name: Validate pull request model
+        run: node .github/archimate-validator/validate-model.mjs source/design.archimate

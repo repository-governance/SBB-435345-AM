@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "2.0",
+  "kind": "SBB",
+  "id": "435345",
+  "title": "Operational Gateway Innovation Center",
+  "repositorySlug": "SBB-435345-AM",
+  "description": "Permite integrar la red interna del banco con la red externa del centro de innovación.",
+  "keyFeatures": [],
+  "businessScenarios": [],
+  "serviceDomain": "",
+  "classification": "AM",
+  "solutionArchitectCode": "AS131",
+  "requestedBy": "miguelcespedes",
+  "requestId": "c58fa210-72e9-44d0-8cfe-cd5fa5baaaa2",
+  "registeredAt": "2026-12-16T10:50:49.758Z",
+  "parentBbg": "BBG-0876",
+  "parentBbb": "BBB-0393",
+  "artifacts": {
+    "design": "source/design.archimate",
+    "exchange": "exchange/exchange.xml",
+    "documentation": "docs/README.md"
+  },
+  "inventory": {
+    "views": 0,
+    "viewDetails": [],
+    "elements": {
+      "ApplicationComponent": 0,
+      "ApplicationFunction": 0,
+      "ApplicationInterface": 0,
+      "ApplicationService": 0,
+      "DataObject": 0,
+      "Location": 0
+    },
+    "totalElements": 0,
+    "relationships": 0
+  },
+  "compliance": {
+    "architecture": "",
+    "security": "",
+    "integration": ""
+  },
+  "dependencies": [],
+  "status": "draft",
+  "releases": [
+    {
+      "version": 1,
+      "planId": "D-89263",
+      "requestedBy": "miguelcespedes",
+      "solutionArchitectCode": "AS131",
+      "requestId": "c58fa210-72e9-44d0-8cfe-cd5fa5baaaa2",
+      "registeredAt": "2026-12-16T10:50:49.758Z"
+    }
+  ]
+}

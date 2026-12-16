@@ -1,0 +1,8 @@
+{
+  "name": "sbb-archimate-validator",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@cda/archi-semantic-core": "0.5.0"
+  }
+}

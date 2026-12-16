@@ -1,0 +1,163 @@
+name: Publish ArchiMate model
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - source/design.archimate
+      - .github/scripts/generate-thumbnail.js
+      - .github/workflows/publish-model.yml
+
+permissions:
+  contents: write
+  pull-requests: read
+
+concurrency:
+  group: sbb-master-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out the pushed master commit
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Identify merged PR and verify its approval
+        id: source-pr
+        uses: actions/github-script@v7
+        env:
+          TRUSTED_APPROVER: archiops-agent[bot]
+        with:
+          script: |
+            const { hasReleaseApproval } = require('./.github/scripts/approval-check.cjs');
+            const { data: pullRequests } = await github.rest.repos.listPullRequestsAssociatedWithCommit({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              commit_sha: context.sha,
+            });
+            const pullRequest = pullRequests.find((pull) =>
+              pull.merged_at
+              && pull.base?.ref === 'master'
+              && pull.merge_commit_sha === context.sha);
+            if (!pullRequest) {
+              core.info('This master push is not a merged pull request; running thumbnail publication only.');
+              core.setOutput('is-release', 'false');
+              return;
+            }
+            const reviews = await github.paginate(github.rest.pulls.listReviews, {
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              pull_number: pullRequest.number,
+              per_page: 100,
+            });
+            if (!hasReleaseApproval(reviews, {
+              author: pullRequest.user.login,
+              headSha: pullRequest.head.sha,
+              trustedBotLogin: process.env.TRUSTED_APPROVER,
+            })) {
+              core.setFailed('The final PR commit must be approved by a human or archiops-agent before release.');
+              return;
+            }
+            core.setOutput('is-release', 'true');
+            core.setOutput('pull-number', String(pullRequest.number));
+            core.setOutput('pull-url', pullRequest.html_url);
+            core.setOutput('plan-id', pullRequest.head.ref);
+            core.setOutput('merge-commit', pullRequest.merge_commit_sha);
+
+      - name: Test release and thumbnail helpers
+        run: node --test .github/scripts/*.test.{cjs,mjs}
+
+      - name: Check out pinned thumbnail generator
+        uses: actions/checkout@v4
+        with:
+          repository: Continuous-DrivenArchitecture/archimate-thumbnail-generator
+          ref: 06209e094f62a7512c7225d6a1e6d69fd4e4d785
+          path: .thumbnail-generator
+          persist-credentials: false
+
+      - name: Install thumbnail generator dependencies
+        run: npm ci --prefix .thumbnail-generator
+
+      - name: Render thumbnails for every view
+        id: generate
+        run: node .github/scripts/generate-thumbnail.js
+
+      - name: Update thumbnails and manifest views
+        if: steps.generate.outputs.generated == 'true'
+        run: node .github/scripts/generate-thumbnail.js publish artifacts
+
+      - name: Prepare release artifact and manifest metadata
+        if: steps.source-pr.outputs.is-release == 'true'
+        id: release
+        env:
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          PR_NUMBER: ${{ steps.source-pr.outputs.pull-number }}
+          PR_URL: ${{ steps.source-pr.outputs.pull-url }}
+          MERGE_COMMIT: ${{ steps.source-pr.outputs.merge-commit }}
+          PLAN_ID: ${{ steps.source-pr.outputs.plan-id }}
+        run: |
+          latest="$(git tag --list 'v[0-9]*' --sort=-version:refname | head -n 1)"
+          export LATEST_TAG="$latest"
+          node .github/scripts/release-model.mjs
+
+      - name: Verify release tag is unused
+        if: steps.source-pr.outputs.is-release == 'true'
+        env:
+          VERSION: ${{ steps.release.outputs.version }}
+        run: |
+          remote_tag="$(git ls-remote --tags origin "refs/tags/${VERSION}")" || {
+            echo "::error::Could not verify whether tag ${VERSION} already exists."
+            exit 1
+          }
+          if [[ -n "$remote_tag" ]]; then
+            echo "::error::Tag ${VERSION} already exists. Release tags are immutable; refusing to replace it."
+            exit 1
+          fi
+
+      - name: Commit release and thumbnail metadata together
+        if: steps.source-pr.outputs.is-release == 'true' || steps.generate.outputs.generated == 'true'
+        env:
+          VERSION: ${{ steps.release.outputs.version }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add manifest.json thumbnails
+          if git diff --cached --quiet; then
+            echo "No release or thumbnail metadata changed."
+            exit 0
+          fi
+          if [[ -n "$VERSION" ]]; then
+            git commit -m "chore: publish SBB release ${VERSION}"
+          else
+            git commit -m "chore: update SBB thumbnails"
+          fi
+          git push origin HEAD:master
+
+      - name: Create and push version tag
+        if: steps.source-pr.outputs.is-release == 'true'
+        env:
+          VERSION: ${{ steps.release.outputs.version }}
+        run: |
+          git tag "$VERSION"
+          git push origin "refs/tags/${VERSION}:refs/tags/${VERSION}"
+
+      - name: Publish GitHub Release
+        if: steps.source-pr.outputs.is-release == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "${{ steps.release.outputs.version }}" \
+            "release-artifacts/${{ steps.release.outputs.artifact }}" \
+            "release-artifacts/${{ steps.release.outputs.artifact }}.sha256" \
+            --title "${{ steps.release.outputs.version }}" \
+            --notes "Approved ArchiMate model from merged pull request #${{ steps.source-pr.outputs.pull-number }}."

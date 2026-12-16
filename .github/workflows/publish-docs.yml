@@ -1,0 +1,161 @@
+name: Publish ArchiMate documentation
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - source/design.archimate
+      - .github/scripts/generate-thumbnail.js
+      - .github/workflows/publish-docs.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sbb-master-publish
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    if: github.event_name != 'workflow_dispatch' || github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    outputs:
+      visibility: ${{ steps.repository.outputs.visibility }}
+      pages-generated: ${{ steps.report.outputs.pages-generated }}
+    steps:
+      - name: Read repository visibility
+        id: repository
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { data: repository } = await github.rest.repos.get({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+            });
+            core.setOutput('visibility', repository.visibility);
+            core.info(`Repository visibility: ${repository.visibility}`);
+
+      - name: Check out the selected model revision
+        uses: actions/checkout@v4
+        with:
+          ref: master
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Check out pinned Archi runtime
+        uses: actions/checkout@v4
+        with:
+          repository: Continuous-DrivenArchitecture/archimate-thumbnail-generator
+          ref: 06209e094f62a7512c7225d6a1e6d69fd4e4d785
+          path: .thumbnail-generator
+          persist-credentials: false
+
+      - name: Install Archi runtime dependencies
+        run: npm ci --prefix .thumbnail-generator
+
+      - name: Generate Archi HTML report
+        id: report
+        run: node .github/scripts/generate-thumbnail.js pages-only
+
+      - name: Commit generated HTML report to the repository
+        if: steps.report.outputs.pages-generated == 'true'
+        run: |
+          mkdir -p docs
+          rsync -a --delete --exclude='README.md' artifacts/pages/ docs/
+          cat > docs/README.md <<'EOF'
+          # ArchiMate documentation
+
+          The generated HTML report starts at [index.html](index.html).
+          Clone or download the repository and open `docs/index.html` in a browser.
+          EOF
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --all docs
+          if git diff --cached --quiet; then
+            echo "The generated ArchiMate report is already current."
+            exit 0
+          fi
+          git commit -m "docs: update generated ArchiMate report"
+          git push origin HEAD:master
+
+      - name: Save generated documentation
+        if: steps.report.outputs.pages-generated == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: archimate-html-report
+          path: artifacts/pages
+          if-no-files-found: error
+          retention-days: 30
+
+  prepare-pages:
+    needs: generate
+    if: needs.generate.outputs.visibility == 'public' && needs.generate.outputs.pages-generated == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+    steps:
+      - name: Download generated documentation
+        uses: actions/download-artifact@v4
+        with:
+          name: archimate-html-report
+          path: artifacts/pages
+
+      - name: Enable GitHub Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Upload Archi HTML report for Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: artifacts/pages
+
+  deploy:
+    needs: prepare-pages
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
+      id-token: write
+      pages: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Wait for Pages artifact metadata
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const attempts = 15;
+            for (let attempt = 1; attempt <= attempts; attempt += 1) {
+              const { data } = await github.rest.actions.listWorkflowRunArtifacts({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                run_id: context.runId,
+                per_page: 100,
+              });
+              const artifact = data.artifacts.find(
+                (item) => item.name === 'github-pages' && !item.expired,
+              );
+              if (artifact) {
+                core.info(`Pages artifact is available (ID ${artifact.id}).`);
+                return;
+              }
+              if (attempt < attempts) {
+                core.info(`Pages artifact is not visible yet (attempt ${attempt}/${attempts}); retrying.`);
+                await new Promise((resolve) => setTimeout(resolve, 2000));
+              }
+            }
+            throw new Error('Pages artifact metadata did not become available within 30 seconds.');
+
+      - name: Deploy documentation to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
