@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html class="frame" lang="en">
+<head>
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-8">
+	<title>SBB-AM-435345 Operational Gateway Innovation Center</title>
+
+	<!-- JQUERY -->
+	<script type="text/javascript" src="../../lib/jquery/jquery.min.js"></script>
+	<!-- BOOTSTRAP -->
+	<link type="text/css" rel="stylesheet" href="../../lib/bootstrap/css/bootstrap.min.yeti.css">
+	<script type="text/javascript" src="../../lib/bootstrap/js/bootstrap-3.4.1.min.js"></script>
+	<!-- REPORT SPECIFIC -->
+	<link type="text/css" rel="stylesheet" href="../../css/model.css">
+	<link type="text/css" rel="stylesheet" href="../../css/i18n.css">
+	<script type="text/javascript" src="../../js/frame.js"></script>
+	<script type="text/javascript" src="../../js/imageMapResizer.min.js"></script>
+</head>
+
+<body>
+	<div class="panel panel-default root-panel">
+
+		<div class="panel-heading root-panel-heading">
+            <!-- Name -->
+               <b>SBB-AM-435345 Operational Gateway Innovation Center</b>
+
+            <!-- If a View with Viewpoint -->
+		</div>
+
+		<div class="panel-body root-panel-body">
+		    <!-- If this is a digram model (has children and no bounds) show the image -->
+
+			<div role="tabpanel">
+				<!-- Nav tabs -->
+				<ul class="nav nav-tabs" role="tablist">
+                    <!-- Purpose / Documentation / Content -->
+                       <li role="presentation" class="active"><a href="#documentation" aria-controls="documentation" role="tab" data-toggle="tab" class="i18n-purpose"></a></li>
+
+                    <!-- Properties -->
+                    <li role="presentation"><a href="#properties" aria-controls="properties" role="tab" data-toggle="tab" class="i18n-properties"></a></li>
+
+                    <!-- Analysis -->
+
+						<li role="presentation"><a href="#query" aria-controls="query" role="tab" data-toggle="tab" class="i18n-query"></a></li>
+				</ul>
+
+				<!-- Tab panes -->
+				<div class="tab-content">
+					<div role="tabpanel" class="tab-pane active" id="documentation">
+						<div class="documentation" style="white-space:pre-wrap"><div class="markdown-body"><p>Permite integrar la red interna del banco con la red externa del centro de innovación.</p>
+</div></div>
+                        <div class="convertlinks documentation" style="white-space:pre-wrap"></div>
+					</div>
+					<div role="tabpanel" class="tab-pane" id="properties">
+						<table class="table table-striped table-hover table-condensed">
+							<thead>
+								<tr>
+									<th class="i18n-key"></th>
+									<th class="i18n-value"></th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr><td>BBGCODE</td><td class="convertlinks no-margin" style="white-space:pre-wrap">0876</td></tr><tr><td>BBBCODE</td><td class="convertlinks no-margin" style="white-space:pre-wrap">0393</td></tr><tr><td>SBBCODE </td><td class="convertlinks no-margin" style="white-space:pre-wrap">435345</td></tr><tr><td>SBBTYPE</td><td class="convertlinks no-margin" style="white-space:pre-wrap">AM</td></tr><tr><td>APPCODE</td><td class="convertlinks no-margin" style="white-space:pre-wrap">ICXT</td></tr><tr><td>ASCODE</td><td class="convertlinks no-margin" style="white-space:pre-wrap">AS131</td></tr><tr><td>SDAS</td><td class="convertlinks no-margin" style="white-space:pre-wrap">D-89263</td></tr>
+							</tbody>
+						</table>
+					</div>
+					<div role="tabpanel" class="tab-pane" id="analysis">
+						<table class="table table-striped table-hover table-condensed" id="used-in-views">
+							<thead>
+								<tr><th colspan="2" class="i18n-used-in-views" /></tr>
+								<tr>
+									<th class="i18n-name"></th>
+									<th class="i18n-viewpoint"></th>
+								</tr>
+							</thead>
+							<tbody>
+							</tbody>
+						</table>
+						<table class="table table-striped table-hover table-condensed" id="model-relations">
+							<thead>
+								<tr><th colspan="4" class="i18n-model-relations" /></tr>
+								<tr>
+									<th class="i18n-name"></th>
+									<th class="i18n-type"></th>
+									<th class="i18n-source"></th>
+									<th class="i18n-target"></th>
+								</tr>
+							</thead>
+							<tbody>
+							</tbody>
+						</table>
+					</div>
+						<div role="tabpanel" class="tab-pane" id="query">
+						<br>
+						<style>
+						#myprompt {
+						    width: 80%;
+						    font-family: Consolas,Monaco, monospace;
+						}
+						</style>
+
+						<div id='myconsole'></div>
+
+						<p>
+							<tt><span id="useid">alasql</span> &gt;</tt> <input id='myprompt' autofocus/> 
+						</p>
+
+						<script src='../../lib/alasql/alasql.min.js'></script>
+
+						<script>
+							function decodeURL(s) {
+								return decodeURIComponent(s.replace(/\+/g, "%20"));
+							}
+
+							var first = decodeURI(location.search.substr(1));
+						 	alasql.options.logtarget = 'myconsole';
+							alasql.prompt('myprompt','useid');
+							alasql.prompt('myprompt','useid', first);
+
+							var dataElements = [ ];	  
+						  	var dataProperties = [ ];
+						 	var dataRelationships = [ ];
+						 	var dataViews = [ ];
+						 	var dataViewsContent = [ ];
+						 	var dataFolders = [ ];
+						 	var dataFoldersContent = [ ];
+
+							dataFolders.push({id:"48f3d803-dd91-4e7f-97b9-84a83573e2d4", type:"ArchimateModel", name:decodeURL("SBB-AM-435345+Operational+Gateway+Innovation+Center"), documentation:decodeURL("")});
+								dataFoldersContent.push({folderid:"48f3d803-dd91-4e7f-97b9-84a83573e2d4", contentid:"73b595ac-f01f-45e8-ad18-6046fa24bd56", contenttype:"Folder"});
+								dataFolders.push({id:"73b595ac-f01f-45e8-ad18-6046fa24bd56", type:"Folder", name:decodeURL("Strategy"), documentation:decodeURL("")});
+
+								dataFoldersContent.push({folderid:"48f3d803-dd91-4e7f-97b9-84a83573e2d4", contentid:"f0e82473-59ec-4666-89ee-c326599adecf", contenttype:"Folder"});
+								dataFolders.push({id:"f0e82473-59ec-4666-89ee-c326599adecf", type:"Folder", name:decodeURL("Business"), documentation:decodeURL("")});
+
+								dataFoldersContent.push({folderid:"48f3d803-dd91-4e7f-97b9-84a83573e2d4", contentid:"ecaa83a8-8666-4332-8cf9-9039f019fd25", contenttype:"Folder"});
+								dataFolders.push({id:"ecaa83a8-8666-4332-8cf9-9039f019fd25", type:"Folder", name:decodeURL("Application"), documentation:decodeURL("")});
+									dataFoldersContent.push({folderid:"ecaa83a8-8666-4332-8cf9-9039f019fd25", contentid:"id-e858bbfec87340d4a20dad321add57a5", contenttype:"ApplicationComponent"});
+										dataElements.push({id:"id-e858bbfec87340d4a20dad321add57a5", type:"ApplicationComponent", specialization:decodeURL(""), name:decodeURL("Application+Component"), documentation:decodeURL("Microservicio+alojado.")});
+													dataProperties.push({conceptid:"id-e858bbfec87340d4a20dad321add57a5", propkey:decodeURL("BBCODE"), propvalue:decodeURL("%5B%5BBBCODE%5D%5D")});
+													dataProperties.push({conceptid:"id-e858bbfec87340d4a20dad321add57a5", propkey:decodeURL("UNIQUECODE"), propvalue:decodeURL("%5B%5BUNIQUECODE%5D%5D")});
+													dataProperties.push({conceptid:"id-e858bbfec87340d4a20dad321add57a5", propkey:decodeURL("TYPE"), propvalue:decodeURL("AM")});
+													dataProperties.push({conceptid:"id-e858bbfec87340d4a20dad321add57a5", propkey:decodeURL("SUBTYPE"), propvalue:decodeURL("%5B%5BSUBTYPE%5D%5D")});
+													dataProperties.push({conceptid:"id-e858bbfec87340d4a20dad321add57a5", propkey:decodeURL("COMPONENTTYPE"), propvalue:decodeURL("MS")});
+													dataProperties.push({conceptid:"id-e858bbfec87340d4a20dad321add57a5", propkey:decodeURL("APPCODE"), propvalue:decodeURL("ICXT")});
+													dataProperties.push({conceptid:"id-e858bbfec87340d4a20dad321add57a5", propkey:decodeURL("URLINFO"), propvalue:decodeURL("%5B%5BURLINFO%5D%5D")});
+													dataProperties.push({conceptid:"id-e858bbfec87340d4a20dad321add57a5", propkey:decodeURL("CHANGETYPE"), propvalue:decodeURL("%5B%5BCHANGETYPE%5D%5D")});
+													dataProperties.push({conceptid:"id-e858bbfec87340d4a20dad321add57a5", propkey:decodeURL("DESCRIPTION"), propvalue:decodeURL("%5B%5BDESCRIPTION%5D%5D")});
+													dataProperties.push({conceptid:"id-e858bbfec87340d4a20dad321add57a5", propkey:decodeURL("SYNCTYPE"), propvalue:decodeURL("%5B%5BSYNCTYPE%5D%5D")});
+													dataProperties.push({conceptid:"id-e858bbfec87340d4a20dad321add57a5", propkey:decodeURL("VOLUMETRY"), propvalue:decodeURL("%5B%5BVOLUMETRY%5D%5D")});
+													dataProperties.push({conceptid:"id-e858bbfec87340d4a20dad321add57a5", propkey:decodeURL("QUANTITYMETHODS"), propvalue:decodeURL("%5B%5BQUANTITYMETHODS%5D%5D")});
+													dataProperties.push({conceptid:"id-e858bbfec87340d4a20dad321add57a5", propkey:decodeURL("ISREUSABLE"), propvalue:decodeURL("%5B%5BISREUSABLE%5D%5D")});
+
+									dataFoldersContent.push({folderid:"ecaa83a8-8666-4332-8cf9-9039f019fd25", contentid:"id-745fd04e77dc4bf0822af49b365e76fb", contenttype:"DataObject"});
+										dataElements.push({id:"id-745fd04e77dc4bf0822af49b365e76fb", type:"DataObject", specialization:decodeURL(""), name:decodeURL("VLT_OWNER_SBB"), documentation:decodeURL("")});
+													dataProperties.push({conceptid:"id-745fd04e77dc4bf0822af49b365e76fb", propkey:decodeURL("BBCODE"), propvalue:decodeURL("%5B%5BBBCODE%5D%5D")});
+													dataProperties.push({conceptid:"id-745fd04e77dc4bf0822af49b365e76fb", propkey:decodeURL("UNIQUECODE"), propvalue:decodeURL("%5B%5BUNIQUECODE%5D%5D")});
+													dataProperties.push({conceptid:"id-745fd04e77dc4bf0822af49b365e76fb", propkey:decodeURL("COMPONENTTYPE"), propvalue:decodeURL("VLT")});
+													dataProperties.push({conceptid:"id-745fd04e77dc4bf0822af49b365e76fb", propkey:decodeURL("APPCODE"), propvalue:decodeURL("ICXT")});
+													dataProperties.push({conceptid:"id-745fd04e77dc4bf0822af49b365e76fb", propkey:decodeURL("URLINFO"), propvalue:decodeURL("%5B%5BURLINFO%5D%5D")});
+													dataProperties.push({conceptid:"id-745fd04e77dc4bf0822af49b365e76fb", propkey:decodeURL("CHANGETYPE"), propvalue:decodeURL("%5B%5BCHANGETYPE%5D%5D")});
+													dataProperties.push({conceptid:"id-745fd04e77dc4bf0822af49b365e76fb", propkey:decodeURL("DESCRIPTION"), propvalue:decodeURL("%5B%5BDESCRIPTION%5D%5D")});
+
+									dataFoldersContent.push({folderid:"ecaa83a8-8666-4332-8cf9-9039f019fd25", contentid:"id-2f24e84fff5b45bda4ddbfc742cbf285", contenttype:"ApplicationService"});
+										dataElements.push({id:"id-2f24e84fff5b45bda4ddbfc742cbf285", type:"ApplicationService", specialization:decodeURL(""), name:decodeURL("%5B%5Bfunctional+description%5D%5D"), documentation:decodeURL("")});
+									dataFoldersContent.push({folderid:"ecaa83a8-8666-4332-8cf9-9039f019fd25", contentid:"id-9f7a23539881449e9d862dc64ec263ad", contenttype:"ApplicationComponent"});
+										dataElements.push({id:"id-9f7a23539881449e9d862dc64ec263ad", type:"ApplicationComponent", specialization:decodeURL(""), name:decodeURL("Application+Component"), documentation:decodeURL("")});
+													dataProperties.push({conceptid:"id-9f7a23539881449e9d862dc64ec263ad", propkey:decodeURL("BBCODE"), propvalue:decodeURL("%5B%5BBBCODE%5D%5D")});
+													dataProperties.push({conceptid:"id-9f7a23539881449e9d862dc64ec263ad", propkey:decodeURL("TYPE"), propvalue:decodeURL("%5B%5BAM%7CSD%5D%5D")});
+													dataProperties.push({conceptid:"id-9f7a23539881449e9d862dc64ec263ad", propkey:decodeURL("COMPONENTTYPE"), propvalue:decodeURL("SBB")});
+
+									dataFoldersContent.push({folderid:"ecaa83a8-8666-4332-8cf9-9039f019fd25", contentid:"id-993288858b2e4b6a8fd110d155511a12", contenttype:"ApplicationInterface"});
+										dataElements.push({id:"id-993288858b2e4b6a8fd110d155511a12", type:"ApplicationInterface", specialization:decodeURL(""), name:decodeURL("Application+Interface"), documentation:decodeURL("")});
+													dataProperties.push({conceptid:"id-993288858b2e4b6a8fd110d155511a12", propkey:decodeURL("BBCODE"), propvalue:decodeURL("%5B%5BBBCODE%5D%5D")});
+													dataProperties.push({conceptid:"id-993288858b2e4b6a8fd110d155511a12", propkey:decodeURL("UNIQUECODE"), propvalue:decodeURL("%5B%5BUNIQUECODE%5D%5D")});
+													dataProperties.push({conceptid:"id-993288858b2e4b6a8fd110d155511a12", propkey:decodeURL("TYPE"), propvalue:decodeURL("AM")});
+													dataProperties.push({conceptid:"id-993288858b2e4b6a8fd110d155511a12", propkey:decodeURL("SUBTYPE"), propvalue:decodeURL("%5B%5BSUBTYPE%5D%5D")});
+													dataProperties.push({conceptid:"id-993288858b2e4b6a8fd110d155511a12", propkey:decodeURL("COMPONENTTYPE"), propvalue:decodeURL("API")});
+													dataProperties.push({conceptid:"id-993288858b2e4b6a8fd110d155511a12", propkey:decodeURL("APPCODE"), propvalue:decodeURL("ICXT")});
+													dataProperties.push({conceptid:"id-993288858b2e4b6a8fd110d155511a12", propkey:decodeURL("URLINFO"), propvalue:decodeURL("%5B%5BURLINFO%5D%5D")});
+													dataProperties.push({conceptid:"id-993288858b2e4b6a8fd110d155511a12", propkey:decodeURL("CHANGETYPE"), propvalue:decodeURL("%5B%5BCHANGETYPE%5D%5D")});
+													dataProperties.push({conceptid:"id-993288858b2e4b6a8fd110d155511a12", propkey:decodeURL("DESCRIPTION"), propvalue:decodeURL("%5B%5BDESCRIPTION%5D%5D")});
+													dataProperties.push({conceptid:"id-993288858b2e4b6a8fd110d155511a12", propkey:decodeURL("SYNCTYPE"), propvalue:decodeURL("%5B%5BSYNCTYPE%5D%5D")});
+													dataProperties.push({conceptid:"id-993288858b2e4b6a8fd110d155511a12", propkey:decodeURL("VOLUMETRY"), propvalue:decodeURL("%5B%5BVOLUMETRY%5D%5D")});
+													dataProperties.push({conceptid:"id-993288858b2e4b6a8fd110d155511a12", propkey:decodeURL("DETAIL"), propvalue:decodeURL("DEPENDENCIA")});
+
+									dataFoldersContent.push({folderid:"ecaa83a8-8666-4332-8cf9-9039f019fd25", contentid:"id-0de9af8a02674cafaf8e1680bb716d2f", contenttype:"ApplicationInterface"});
+										dataElements.push({id:"id-0de9af8a02674cafaf8e1680bb716d2f", type:"ApplicationInterface", specialization:decodeURL(""), name:decodeURL("Application+Interface"), documentation:decodeURL("")});
+													dataProperties.push({conceptid:"id-0de9af8a02674cafaf8e1680bb716d2f", propkey:decodeURL("UNIQUECODE"), propvalue:decodeURL("%5B%5BUNIQUECODE%5D%5D")});
+													dataProperties.push({conceptid:"id-0de9af8a02674cafaf8e1680bb716d2f", propkey:decodeURL("COMPONENTTYPE"), propvalue:decodeURL("EDP")});
+													dataProperties.push({conceptid:"id-0de9af8a02674cafaf8e1680bb716d2f", propkey:decodeURL("DESCRIPTION"), propvalue:decodeURL("%5B%5BDESCRIPTION%5D%5D")});
+													dataProperties.push({conceptid:"id-0de9af8a02674cafaf8e1680bb716d2f", propkey:decodeURL("PATH"), propvalue:decodeURL("%5B%5BPATH%5D%5D")});
+													dataProperties.push({conceptid:"id-0de9af8a02674cafaf8e1680bb716d2f", propkey:decodeURL("METHOD"), propvalue:decodeURL("%5B%5BMETHOD%5D%5D")});
+													dataProperties.push({conceptid:"id-0de9af8a02674cafaf8e1680bb716d2f", propkey:decodeURL("BACKREFERENCE"), propvalue:decodeURL("%5B%5BBACKREFERENCE%5D%5D")});
+													dataProperties.push({conceptid:"id-0de9af8a02674cafaf8e1680bb716d2f", propkey:decodeURL("INTERFACEREFERENCE"), propvalue:decodeURL("%5B%5BINTERFACEREFERENCE%5D%5D")});
+
+
+								dataFoldersContent.push({folderid:"48f3d803-dd91-4e7f-97b9-84a83573e2d4", contentid:"ab7e82eb-1859-4aa8-bb13-5018947bcd5c", contenttype:"Folder"});
+								dataFolders.push({id:"ab7e82eb-1859-4aa8-bb13-5018947bcd5c", type:"Folder", name:decodeURL("Technology+%26+Physical"), documentation:decodeURL("")});
+									dataFoldersContent.push({folderid:"ab7e82eb-1859-4aa8-bb13-5018947bcd5c", contentid:"id-961d011ef4d74c729e4300b569dabfd3", contenttype:"Node"});
+										dataElements.push({id:"id-961d011ef4d74c729e4300b569dabfd3", type:"Node", specialization:decodeURL(""), name:decodeURL("Azure+Load+Balancer"), documentation:decodeURL("")});
+													dataProperties.push({conceptid:"id-961d011ef4d74c729e4300b569dabfd3", propkey:decodeURL("Nombre"), propvalue:decodeURL("Microsoft+Azure+Application+Gateway")});
+													dataProperties.push({conceptid:"id-961d011ef4d74c729e4300b569dabfd3", propkey:decodeURL("Descripci%C3%B3n"), propvalue:decodeURL("Application+Gateway+es+un+balanceador+de+carga+de+tr%C3%A1fico+que+opera+a+nivel+de+capa+7.+As%C3%AD+mismo%2C+Application+Gateway+tiene+la+capacidad+de+tomar+decisiones+de+enrutamiento+basadas+en+atributos+adicionales+de+una+solicitud+HTTP%28S%29%2C+por+ejemplo+los+encabezados+de+host+o+la+ruta+de+acceso+del+URI.")});
+
+									dataFoldersContent.push({folderid:"ab7e82eb-1859-4aa8-bb13-5018947bcd5c", contentid:"id-4115ee5b4462451da629eb79fd82bfcc", contenttype:"TechnologyService"});
+										dataElements.push({id:"id-4115ee5b4462451da629eb79fd82bfcc", type:"TechnologyService", specialization:decodeURL(""), name:decodeURL("Distribution"), documentation:decodeURL("")});
+									dataFoldersContent.push({folderid:"ab7e82eb-1859-4aa8-bb13-5018947bcd5c", contentid:"id-84d762fec3ff4dcea5bbe96a72958011", contenttype:"Node"});
+										dataElements.push({id:"id-84d762fec3ff4dcea5bbe96a72958011", type:"Node", specialization:decodeURL(""), name:decodeURL("Web+Application+Firewall"), documentation:decodeURL("")});
+									dataFoldersContent.push({folderid:"ab7e82eb-1859-4aa8-bb13-5018947bcd5c", contentid:"id-0a755e02b7dd4131837e292c1d337d8a", contenttype:"Node"});
+										dataElements.push({id:"id-0a755e02b7dd4131837e292c1d337d8a", type:"Node", specialization:decodeURL(""), name:decodeURL("Azure+API+Management"), documentation:decodeURL("")});
+									dataFoldersContent.push({folderid:"ab7e82eb-1859-4aa8-bb13-5018947bcd5c", contentid:"id-3209c1ed00c5456e9066cdbc5de8cd99", contenttype:"TechnologyService"});
+										dataElements.push({id:"id-3209c1ed00c5456e9066cdbc5de8cd99", type:"TechnologyService", specialization:decodeURL(""), name:decodeURL("Gateway"), documentation:decodeURL("")});
+									dataFoldersContent.push({folderid:"ab7e82eb-1859-4aa8-bb13-5018947bcd5c", contentid:"id-4a2e44588c2c4c8baa45ae7732b36c35", contenttype:"TechnologyService"});
+										dataElements.push({id:"id-4a2e44588c2c4c8baa45ae7732b36c35", type:"TechnologyService", specialization:decodeURL(""), name:decodeURL("Protection"), documentation:decodeURL("")});
+									dataFoldersContent.push({folderid:"ab7e82eb-1859-4aa8-bb13-5018947bcd5c", contentid:"id-fbd424bb3b4e4cf8b787f55ad2bb535b", contenttype:"TechnologyService"});
+										dataElements.push({id:"id-fbd424bb3b4e4cf8b787f55ad2bb535b", type:"TechnologyService", specialization:decodeURL(""), name:decodeURL("Key+Mgmt."), documentation:decodeURL("")});
+									dataFoldersContent.push({folderid:"ab7e82eb-1859-4aa8-bb13-5018947bcd5c", contentid:"id-789592d389e44f10846fb3d65647402d", contenttype:"Node"});
+										dataElements.push({id:"id-789592d389e44f10846fb3d65647402d", type:"Node", specialization:decodeURL(""), name:decodeURL("HashiCorp+Vault"), documentation:decodeURL("")});
+									dataFoldersContent.push({folderid:"ab7e82eb-1859-4aa8-bb13-5018947bcd5c", contentid:"id-5a71d10f1c034631beffc1fa47a5ef56", contenttype:"TechnologyService"});
+										dataElements.push({id:"id-5a71d10f1c034631beffc1fa47a5ef56", type:"TechnologyService", specialization:decodeURL(""), name:decodeURL("Hosting"), documentation:decodeURL("")});
+									dataFoldersContent.push({folderid:"ab7e82eb-1859-4aa8-bb13-5018947bcd5c", contentid:"id-36b1d0da8e4b45dc8a177b1559eb4c8e", contenttype:"Node"});
+										dataElements.push({id:"id-36b1d0da8e4b45dc8a177b1559eb4c8e", type:"Node", specialization:decodeURL(""), name:decodeURL("Azure+Kubernetes+Service"), documentation:decodeURL("")});
+
+								dataFoldersContent.push({folderid:"48f3d803-dd91-4e7f-97b9-84a83573e2d4", contentid:"d85a9d5f-29d0-497d-9faa-88d73d67d73f", contenttype:"Folder"});
+								dataFolders.push({id:"d85a9d5f-29d0-497d-9faa-88d73d67d73f", type:"Folder", name:decodeURL("Motivation"), documentation:decodeURL("")});
+
+								dataFoldersContent.push({folderid:"48f3d803-dd91-4e7f-97b9-84a83573e2d4", contentid:"42cbd1d5-fae5-47d9-b897-58dfabd90e6b", contenttype:"Folder"});
+								dataFolders.push({id:"42cbd1d5-fae5-47d9-b897-58dfabd90e6b", type:"Folder", name:decodeURL("Implementation+%26+Migration"), documentation:decodeURL("")});
+
+								dataFoldersContent.push({folderid:"48f3d803-dd91-4e7f-97b9-84a83573e2d4", contentid:"d47f856c-c6b0-4cde-862d-12ba19d993b6", contenttype:"Folder"});
+								dataFolders.push({id:"d47f856c-c6b0-4cde-862d-12ba19d993b6", type:"Folder", name:decodeURL("Other"), documentation:decodeURL("")});
+									dataFoldersContent.push({folderid:"d47f856c-c6b0-4cde-862d-12ba19d993b6", contentid:"id-c47ec3536f964215b4e99835e6635434", contenttype:"Grouping"});
+										dataElements.push({id:"id-c47ec3536f964215b4e99835e6635434", type:"Grouping", specialization:decodeURL(""), name:decodeURL("GRP_DESIGN_TOBE"), documentation:decodeURL("")});
+									dataFoldersContent.push({folderid:"d47f856c-c6b0-4cde-862d-12ba19d993b6", contentid:"id-12f3b03e06fd49f3822e5a4c5e617139", contenttype:"Location"});
+										dataElements.push({id:"id-12f3b03e06fd49f3822e5a4c5e617139", type:"Location", specialization:decodeURL(""), name:decodeURL("LOC_COMPANY_TERRITORY"), documentation:decodeURL("")});
+									dataFoldersContent.push({folderid:"d47f856c-c6b0-4cde-862d-12ba19d993b6", contentid:"id-baf5aacbf4ad4aa791b376aa15851291", contenttype:"Grouping"});
+										dataElements.push({id:"id-baf5aacbf4ad4aa791b376aa15851291", type:"Grouping", specialization:decodeURL(""), name:decodeURL("GRP_INTERNAL_TENANT"), documentation:decodeURL("Limite+de+Identidad+donde+se+administran+usuarios+gupos+y+aplicaciones.")});
+									dataFoldersContent.push({folderid:"d47f856c-c6b0-4cde-862d-12ba19d993b6", contentid:"id-b4df135f0245458e8b18ae053433fb9e", contenttype:"Grouping"});
+										dataElements.push({id:"id-b4df135f0245458e8b18ae053433fb9e", type:"Grouping", specialization:decodeURL(""), name:decodeURL("APIM+Workspace"), documentation:decodeURL("")});
+									dataFoldersContent.push({folderid:"d47f856c-c6b0-4cde-862d-12ba19d993b6", contentid:"id-e1341e1e96384e1da6e2b30ef8e14b9a", contenttype:"Grouping"});
+										dataElements.push({id:"id-e1341e1e96384e1da6e2b30ef8e14b9a", type:"Grouping", specialization:decodeURL(""), name:decodeURL("AKS+Namespace"), documentation:decodeURL("Agrupaci%C3%B3n+l%C3%B3gica+de+ejecuci%C3%B3n.")});
+									dataFoldersContent.push({folderid:"d47f856c-c6b0-4cde-862d-12ba19d993b6", contentid:"id-0d0f7a2d505f4ae4b938cdb6ac7c935f", contenttype:"Grouping"});
+										dataElements.push({id:"id-0d0f7a2d505f4ae4b938cdb6ac7c935f", type:"Grouping", specialization:decodeURL(""), name:decodeURL("Dependencias"), documentation:decodeURL("")});
+									dataFoldersContent.push({folderid:"d47f856c-c6b0-4cde-862d-12ba19d993b6", contentid:"id-bd2c73cd9d264b169baea3ea1f590165", contenttype:"Grouping"});
+										dataElements.push({id:"id-bd2c73cd9d264b169baea3ea1f590165", type:"Grouping", specialization:decodeURL(""), name:decodeURL("GRP_SUSCRIPTION_SHAREDSERVICE"), documentation:decodeURL("Ac%C3%A1+documentar+informaci%C3%B3n+relevante+sobre+la+suscripci%C3%B3n+de+Servicios+Compartidos")});
+									dataFoldersContent.push({folderid:"d47f856c-c6b0-4cde-862d-12ba19d993b6", contentid:"id-eb40cfc8736347a286685363f101ce57", contenttype:"Grouping"});
+										dataElements.push({id:"id-eb40cfc8736347a286685363f101ce57", type:"Grouping", specialization:decodeURL(""), name:decodeURL("GRP_SUSCRIPTION_OWNER_SBB"), documentation:decodeURL("Ac%C3%A1+documentar+informaci%C3%B3n+relevante+sobre+la+suscripci%C3%B3n+Owner+del+SBB")});
+													dataProperties.push({conceptid:"id-eb40cfc8736347a286685363f101ce57", propkey:decodeURL("APPCODE"), propvalue:decodeURL("ICXT")});
+
+									dataFoldersContent.push({folderid:"d47f856c-c6b0-4cde-862d-12ba19d993b6", contentid:"id-42c208a512c4462c83fa31d404937ce8", contenttype:"Grouping"});
+										dataElements.push({id:"id-42c208a512c4462c83fa31d404937ce8", type:"Grouping", specialization:decodeURL(""), name:decodeURL("Leyenda+de+componentes"), documentation:decodeURL("Agrupaci%C3%B3n+para+la+leyenda+de+los+colores+y+su+significado")});
+
+								dataFoldersContent.push({folderid:"48f3d803-dd91-4e7f-97b9-84a83573e2d4", contentid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contenttype:"Folder"});
+								dataFolders.push({id:"8211fecd-759e-4c7e-a660-0a9934bd8894", type:"Folder", name:decodeURL("Relations"), documentation:decodeURL("")});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-1710347b8c114dd3aaa006ec3cdcd274", contenttype:"CompositionRelationship"});
+										dataRelationships.push({id:"id-1710347b8c114dd3aaa006ec3cdcd274", type:"CompositionRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-c47ec3536f964215b4e99835e6635434", targetid:"id-12f3b03e06fd49f3822e5a4c5e617139"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-b2c271647ec74a46921b432b8e5d05f2", contenttype:"CompositionRelationship"});
+										dataRelationships.push({id:"id-b2c271647ec74a46921b432b8e5d05f2", type:"CompositionRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-eb40cfc8736347a286685363f101ce57", targetid:"id-36b1d0da8e4b45dc8a177b1559eb4c8e"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-e19bf9b106864b9db545bb56544fd71d", contenttype:"CompositionRelationship"});
+										dataRelationships.push({id:"id-e19bf9b106864b9db545bb56544fd71d", type:"CompositionRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-36b1d0da8e4b45dc8a177b1559eb4c8e", targetid:"id-e1341e1e96384e1da6e2b30ef8e14b9a"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-7e0c7bf7bcc94003a68500640a8a9fa5", contenttype:"CompositionRelationship"});
+										dataRelationships.push({id:"id-7e0c7bf7bcc94003a68500640a8a9fa5", type:"CompositionRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-baf5aacbf4ad4aa791b376aa15851291", targetid:"id-b4df135f0245458e8b18ae053433fb9e"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-220a396d4a27459384d0dd1d7932868d", contenttype:"CompositionRelationship"});
+										dataRelationships.push({id:"id-220a396d4a27459384d0dd1d7932868d", type:"CompositionRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-eb40cfc8736347a286685363f101ce57", targetid:"id-fbd424bb3b4e4cf8b787f55ad2bb535b"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-e416bbff94294e84b715f03cb326a0bf", contenttype:"CompositionRelationship"});
+										dataRelationships.push({id:"id-e416bbff94294e84b715f03cb326a0bf", type:"CompositionRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-bd2c73cd9d264b169baea3ea1f590165", targetid:"id-84d762fec3ff4dcea5bbe96a72958011"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-2a280d971ed94ea48cd899de38a580b6", contenttype:"RealizationRelationship"});
+										dataRelationships.push({id:"id-2a280d971ed94ea48cd899de38a580b6", type:"RealizationRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-789592d389e44f10846fb3d65647402d", targetid:"id-fbd424bb3b4e4cf8b787f55ad2bb535b"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-1563edfe126d4df39b9a19553146c550", contenttype:"ServingRelationship"});
+										dataRelationships.push({id:"id-1563edfe126d4df39b9a19553146c550", type:"ServingRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-84d762fec3ff4dcea5bbe96a72958011", targetid:"id-0a755e02b7dd4131837e292c1d337d8a"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-93297eb6567d4fa99e9bcf8b904cc3a6", contenttype:"CompositionRelationship"});
+										dataRelationships.push({id:"id-93297eb6567d4fa99e9bcf8b904cc3a6", type:"CompositionRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-eb40cfc8736347a286685363f101ce57", targetid:"id-789592d389e44f10846fb3d65647402d"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-dfce6cab95694418968184dd4e089f73", contenttype:"CompositionRelationship"});
+										dataRelationships.push({id:"id-dfce6cab95694418968184dd4e089f73", type:"CompositionRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-bd2c73cd9d264b169baea3ea1f590165", targetid:"id-3209c1ed00c5456e9066cdbc5de8cd99"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-28ea39ed089741589bdba272efb2f326", contenttype:"CompositionRelationship"});
+										dataRelationships.push({id:"id-28ea39ed089741589bdba272efb2f326", type:"CompositionRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-bd2c73cd9d264b169baea3ea1f590165", targetid:"id-961d011ef4d74c729e4300b569dabfd3"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-d0e0906f512848049e431153e474fc65", contenttype:"CompositionRelationship"});
+										dataRelationships.push({id:"id-d0e0906f512848049e431153e474fc65", type:"CompositionRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-eb40cfc8736347a286685363f101ce57", targetid:"id-5a71d10f1c034631beffc1fa47a5ef56"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-0d84a751241b4575b60f0dd6044997ae", contenttype:"CompositionRelationship"});
+										dataRelationships.push({id:"id-0d84a751241b4575b60f0dd6044997ae", type:"CompositionRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-bd2c73cd9d264b169baea3ea1f590165", targetid:"id-4115ee5b4462451da629eb79fd82bfcc"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-c0e819e0574e465bbae611ec8617fdae", contenttype:"RealizationRelationship"});
+										dataRelationships.push({id:"id-c0e819e0574e465bbae611ec8617fdae", type:"RealizationRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-84d762fec3ff4dcea5bbe96a72958011", targetid:"id-4a2e44588c2c4c8baa45ae7732b36c35"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-7bb239a51a684b48b5cb5bedc4ff8f29", contenttype:"RealizationRelationship"});
+										dataRelationships.push({id:"id-7bb239a51a684b48b5cb5bedc4ff8f29", type:"RealizationRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-0a755e02b7dd4131837e292c1d337d8a", targetid:"id-3209c1ed00c5456e9066cdbc5de8cd99"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-05bae7123fc84bf28b3acc6ebb46761d", contenttype:"CompositionRelationship"});
+										dataRelationships.push({id:"id-05bae7123fc84bf28b3acc6ebb46761d", type:"CompositionRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-bd2c73cd9d264b169baea3ea1f590165", targetid:"id-0a755e02b7dd4131837e292c1d337d8a"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-70ef0d29e9ab4790b5caf32584b75cd6", contenttype:"CompositionRelationship"});
+										dataRelationships.push({id:"id-70ef0d29e9ab4790b5caf32584b75cd6", type:"CompositionRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-baf5aacbf4ad4aa791b376aa15851291", targetid:"id-e1341e1e96384e1da6e2b30ef8e14b9a"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-9cbd7e79cc874c65bb0a383cc090dac9", contenttype:"ServingRelationship"});
+										dataRelationships.push({id:"id-9cbd7e79cc874c65bb0a383cc090dac9", type:"ServingRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-961d011ef4d74c729e4300b569dabfd3", targetid:"id-0a755e02b7dd4131837e292c1d337d8a"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-2fd8ce84a63048da9f68704ded9a17e2", contenttype:"CompositionRelationship"});
+										dataRelationships.push({id:"id-2fd8ce84a63048da9f68704ded9a17e2", type:"CompositionRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-0a755e02b7dd4131837e292c1d337d8a", targetid:"id-b4df135f0245458e8b18ae053433fb9e"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-56b950f3b4f44432baa22590dfbf90be", contenttype:"RealizationRelationship"});
+										dataRelationships.push({id:"id-56b950f3b4f44432baa22590dfbf90be", type:"RealizationRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-36b1d0da8e4b45dc8a177b1559eb4c8e", targetid:"id-5a71d10f1c034631beffc1fa47a5ef56"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-8afa9e3017bf485097c564e1b403bc53", contenttype:"CompositionRelationship"});
+										dataRelationships.push({id:"id-8afa9e3017bf485097c564e1b403bc53", type:"CompositionRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-baf5aacbf4ad4aa791b376aa15851291", targetid:"id-0d0f7a2d505f4ae4b938cdb6ac7c935f"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-a1e9a893bfa74a21a58aeebe768c9d92", contenttype:"ServingRelationship"});
+										dataRelationships.push({id:"id-a1e9a893bfa74a21a58aeebe768c9d92", type:"ServingRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-789592d389e44f10846fb3d65647402d", targetid:"id-36b1d0da8e4b45dc8a177b1559eb4c8e"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-aa797dd5175941ce87dcb681f982b701", contenttype:"CompositionRelationship"});
+										dataRelationships.push({id:"id-aa797dd5175941ce87dcb681f982b701", type:"CompositionRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-bd2c73cd9d264b169baea3ea1f590165", targetid:"id-4a2e44588c2c4c8baa45ae7732b36c35"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-c7f473bac3994654be38010485344be5", contenttype:"RealizationRelationship"});
+										dataRelationships.push({id:"id-c7f473bac3994654be38010485344be5", type:"RealizationRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-961d011ef4d74c729e4300b569dabfd3", targetid:"id-4115ee5b4462451da629eb79fd82bfcc"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-fcd546e4ec88433e969cb92e88834971", contenttype:"CompositionRelationship"});
+										dataRelationships.push({id:"id-fcd546e4ec88433e969cb92e88834971", type:"CompositionRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-12f3b03e06fd49f3822e5a4c5e617139", targetid:"id-baf5aacbf4ad4aa791b376aa15851291"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-13b3b3ab60384e64b57721c2a290753b", contenttype:"CompositionRelationship"});
+										dataRelationships.push({id:"id-13b3b3ab60384e64b57721c2a290753b", type:"CompositionRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-e1341e1e96384e1da6e2b30ef8e14b9a", targetid:"id-e858bbfec87340d4a20dad321add57a5"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-3fa8dc049e3c40039f078af915f5f58c", contenttype:"CompositionRelationship"});
+										dataRelationships.push({id:"id-3fa8dc049e3c40039f078af915f5f58c", type:"CompositionRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-b4df135f0245458e8b18ae053433fb9e", targetid:"id-993288858b2e4b6a8fd110d155511a12"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-c393138091274714bf09a94eb8e4101a", contenttype:"CompositionRelationship"});
+										dataRelationships.push({id:"id-c393138091274714bf09a94eb8e4101a", type:"CompositionRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-eb40cfc8736347a286685363f101ce57", targetid:"id-745fd04e77dc4bf0822af49b365e76fb"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-ee8e21f92bd94767b1de85d4e80facfa", contenttype:"AccessRelationship"});
+										dataRelationships.push({id:"id-ee8e21f92bd94767b1de85d4e80facfa", type:"AccessRelationship", specialization:decodeURL(""), name:decodeURL("read"), documentation:decodeURL(""), sourceid:"id-789592d389e44f10846fb3d65647402d", targetid:"id-745fd04e77dc4bf0822af49b365e76fb"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-adc808c3b595475d8e773b2cc6283150", contenttype:"CompositionRelationship"});
+										dataRelationships.push({id:"id-adc808c3b595475d8e773b2cc6283150", type:"CompositionRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-993288858b2e4b6a8fd110d155511a12", targetid:"id-0de9af8a02674cafaf8e1680bb716d2f"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-03e6d355caf9466aaacf8fae3d0bfa02", contenttype:"AssignmentRelationship"});
+										dataRelationships.push({id:"id-03e6d355caf9466aaacf8fae3d0bfa02", type:"AssignmentRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-e858bbfec87340d4a20dad321add57a5", targetid:"id-2f24e84fff5b45bda4ddbfc742cbf285"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-f7b46a89f782430980d124aa6293c690", contenttype:"AssignmentRelationship"});
+										dataRelationships.push({id:"id-f7b46a89f782430980d124aa6293c690", type:"AssignmentRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-0de9af8a02674cafaf8e1680bb716d2f", targetid:"id-2f24e84fff5b45bda4ddbfc742cbf285"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-55804c2f415d49d3976eaedbd6d90495", contenttype:"CompositionRelationship"});
+										dataRelationships.push({id:"id-55804c2f415d49d3976eaedbd6d90495", type:"CompositionRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-0d0f7a2d505f4ae4b938cdb6ac7c935f", targetid:"id-9f7a23539881449e9d862dc64ec263ad"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-6e7debfb504544aebd58500644dcc25b", contenttype:"CompositionRelationship"});
+										dataRelationships.push({id:"id-6e7debfb504544aebd58500644dcc25b", type:"CompositionRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-9f7a23539881449e9d862dc64ec263ad", targetid:"id-993288858b2e4b6a8fd110d155511a12"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-e84507229a1b4b4383bf185037273000", contenttype:"CompositionRelationship"});
+										dataRelationships.push({id:"id-e84507229a1b4b4383bf185037273000", type:"CompositionRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-993288858b2e4b6a8fd110d155511a12", targetid:"id-0de9af8a02674cafaf8e1680bb716d2f"});
+									dataFoldersContent.push({folderid:"8211fecd-759e-4c7e-a660-0a9934bd8894", contentid:"id-8877ef3b813e484d8a44ddf28ef9daa8", contenttype:"ServingRelationship"});
+										dataRelationships.push({id:"id-8877ef3b813e484d8a44ddf28ef9daa8", type:"ServingRelationship", specialization:decodeURL(""), name:decodeURL(""), documentation:decodeURL(""), sourceid:"id-0de9af8a02674cafaf8e1680bb716d2f", targetid:"id-2f24e84fff5b45bda4ddbfc742cbf285"});
+
+								dataFoldersContent.push({folderid:"48f3d803-dd91-4e7f-97b9-84a83573e2d4", contentid:"e83e89d5-0883-4ad8-a2b4-8da2913306b2", contenttype:"Folder"});
+								dataFolders.push({id:"e83e89d5-0883-4ad8-a2b4-8da2913306b2", type:"Folder", name:decodeURL("Views"), documentation:decodeURL("")});
+									dataFoldersContent.push({folderid:"e83e89d5-0883-4ad8-a2b4-8da2913306b2", contentid:"id-27d2e09e736a4d7287a1c9fa75e5e0aa", contenttype:"Folder"});
+									dataFolders.push({id:"id-27d2e09e736a4d7287a1c9fa75e5e0aa", type:"Folder", name:decodeURL("1.+AS-IS"), documentation:decodeURL("")});
+										dataFoldersContent.push({folderid:"id-27d2e09e736a4d7287a1c9fa75e5e0aa", contentid:"id-4e27e85d36c64833a64658909717e4c2", contenttype:"ArchimateDiagramModel"});
+											dataViews.push({id:"id-4e27e85d36c64833a64658909717e4c2", type:"ArchimateDiagramModel", name:decodeURL("DDEF+-+SBB-AM+-+435345+-+Operational+Gateway+Innovation+Center+-+AS-IS"), documentation:decodeURL("Diagrama+que+muestra+las+interfaces+P%C3%BAblicas+y+las+capacidades+funcionales+del+AS-IS")});
+										dataFoldersContent.push({folderid:"id-27d2e09e736a4d7287a1c9fa75e5e0aa", contentid:"id-f75dd23b469742418c296b8480129218", contenttype:"ArchimateDiagramModel"});
+											dataViews.push({id:"id-f75dd23b469742418c296b8480129218", type:"ArchimateDiagramModel", name:decodeURL("DECO+-+SBB-AM+-+435345+-+Operational+Gateway+Innovation+Center+-+AS-IS"), documentation:decodeURL("Diagrama+que+muestra+la+relaci%C3%B3n+entre+Buildings+Blocks+tanto+su+dependencia+como+su+consumo+en+el+AS-IS")});
+										dataFoldersContent.push({folderid:"id-27d2e09e736a4d7287a1c9fa75e5e0aa", contentid:"id-ac7981e8c59b48648b20c414eb9dde4b", contenttype:"ArchimateDiagramModel"});
+											dataViews.push({id:"id-ac7981e8c59b48648b20c414eb9dde4b", type:"ArchimateDiagramModel", name:decodeURL("DCOM+-+SBB-AM+-+435345+-+Operational+Gateway+Innovation+Center+-+AS-IS"), documentation:decodeURL("Diagrama+que+muestra+de+manera+detallada+todos+los+componentes+que+trabajan+en+el+Building+Block+y+permiten+generar+sus+capacidades+de+negocio+en+el+AS-IS.")});
+
+									dataFoldersContent.push({folderid:"e83e89d5-0883-4ad8-a2b4-8da2913306b2", contentid:"id-0df2f51539a64cb281a3d98193d722d6", contenttype:"Folder"});
+									dataFolders.push({id:"id-0df2f51539a64cb281a3d98193d722d6", type:"Folder", name:decodeURL("2.+TO-BE"), documentation:decodeURL("")});
+										dataFoldersContent.push({folderid:"id-0df2f51539a64cb281a3d98193d722d6", contentid:"id-4534d0f14c1941a58bde9631e2d3db25", contenttype:"ArchimateDiagramModel"});
+											dataViews.push({id:"id-4534d0f14c1941a58bde9631e2d3db25", type:"ArchimateDiagramModel", name:decodeURL("DDEF+-+SBB-AM+-+435345+-+Operational+Gateway+Innovation+Center+-+TO-BE"), documentation:decodeURL("Diagrama+que+muestra+las+interfaces+P%C3%BAblicas+y+las+capacidades+funcionales+del+TO-BE")});
+										dataFoldersContent.push({folderid:"id-0df2f51539a64cb281a3d98193d722d6", contentid:"id-d1f248b0117a4777bd4cefb56aa0af30", contenttype:"ArchimateDiagramModel"});
+											dataViews.push({id:"id-d1f248b0117a4777bd4cefb56aa0af30", type:"ArchimateDiagramModel", name:decodeURL("DECO+-+SBB-AM+-+435345+-+Operational+Gateway+Innovation+Center+-+TO-BE"), documentation:decodeURL("Diagrama+que+muestra+la+relaci%C3%B3n+entre+Buildings+Blocks+tanto+su+dependencia+como+su+consumo+en+el+TO-BE")});
+										dataFoldersContent.push({folderid:"id-0df2f51539a64cb281a3d98193d722d6", contentid:"id-2c8b87965d094f2fae338942cc9d7bbe", contenttype:"ArchimateDiagramModel"});
+											dataViews.push({id:"id-2c8b87965d094f2fae338942cc9d7bbe", type:"ArchimateDiagramModel", name:decodeURL("DCOM+-+SBB-AM+-+435345+-+Operational+Gateway+Innovation+Center+-+TO-BE"), documentation:decodeURL("Diagrama+que+muestra+de+manera+detallada+todos+los+componentes+que+trabajan+en+el+Building+Block+y+permiten+generar+sus+capacidades+de+negocio+en+el+TO-BE.")});
+													dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-c47ec3536f964215b4e99835e6635434", contenttype:"Grouping"});
+															dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-12f3b03e06fd49f3822e5a4c5e617139", contenttype:"Location"});
+																	dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-baf5aacbf4ad4aa791b376aa15851291", contenttype:"Grouping"});
+																			dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-b4df135f0245458e8b18ae053433fb9e", contenttype:"Grouping"});
+																					dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-993288858b2e4b6a8fd110d155511a12", contenttype:"ApplicationInterface"});
+																							dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-0de9af8a02674cafaf8e1680bb716d2f", contenttype:"ApplicationInterface"});
+																					
+																			
+																			dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-e1341e1e96384e1da6e2b30ef8e14b9a", contenttype:"Grouping"});
+																					dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-e858bbfec87340d4a20dad321add57a5", contenttype:"ApplicationComponent"});
+																							dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-2f24e84fff5b45bda4ddbfc742cbf285", contenttype:"ApplicationService"});
+																					
+																			
+																			dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-0d0f7a2d505f4ae4b938cdb6ac7c935f", contenttype:"Grouping"});
+																					dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-9f7a23539881449e9d862dc64ec263ad", contenttype:"ApplicationComponent"});
+																							dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-993288858b2e4b6a8fd110d155511a12", contenttype:"ApplicationInterface"});
+																									dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-0de9af8a02674cafaf8e1680bb716d2f", contenttype:"ApplicationInterface"});
+																							
+																					
+																			
+																			dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-bd2c73cd9d264b169baea3ea1f590165", contenttype:"Grouping"});
+																					dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-961d011ef4d74c729e4300b569dabfd3", contenttype:"Node"});
+																					dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-4115ee5b4462451da629eb79fd82bfcc", contenttype:"TechnologyService"});
+																					dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-84d762fec3ff4dcea5bbe96a72958011", contenttype:"Node"});
+																					dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-0a755e02b7dd4131837e292c1d337d8a", contenttype:"Node"});
+																					dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-3209c1ed00c5456e9066cdbc5de8cd99", contenttype:"TechnologyService"});
+																					dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-4a2e44588c2c4c8baa45ae7732b36c35", contenttype:"TechnologyService"});
+																			
+																			dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-eb40cfc8736347a286685363f101ce57", contenttype:"Grouping"});
+																					dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-fbd424bb3b4e4cf8b787f55ad2bb535b", contenttype:"TechnologyService"});
+																					dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-789592d389e44f10846fb3d65647402d", contenttype:"Node"});
+																					dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-5a71d10f1c034631beffc1fa47a5ef56", contenttype:"TechnologyService"});
+																					dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-36b1d0da8e4b45dc8a177b1559eb4c8e", contenttype:"Node"});
+																					dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-745fd04e77dc4bf0822af49b365e76fb", contenttype:"DataObject"});
+																			
+																	
+															
+													
+													dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-42c208a512c4462c83fa31d404937ce8", contenttype:"Grouping"});
+													
+
+																			dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-1710347b8c114dd3aaa006ec3cdcd274", contenttype:"CompositionRelationship"});
+
+																					dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-fcd546e4ec88433e969cb92e88834971", contenttype:"CompositionRelationship"});
+
+																							dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-70ef0d29e9ab4790b5caf32584b75cd6", contenttype:"CompositionRelationship"});
+																							dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-7e0c7bf7bcc94003a68500640a8a9fa5", contenttype:"CompositionRelationship"});
+																							dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-8afa9e3017bf485097c564e1b403bc53", contenttype:"CompositionRelationship"});
+
+																									dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-3fa8dc049e3c40039f078af915f5f58c", contenttype:"CompositionRelationship"});
+
+																											dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-adc808c3b595475d8e773b2cc6283150", contenttype:"CompositionRelationship"});
+
+																													dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-f7b46a89f782430980d124aa6293c690", contenttype:"AssignmentRelationship"});
+
+																					
+																			
+																									dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-13b3b3ab60384e64b57721c2a290753b", contenttype:"CompositionRelationship"});
+
+																											dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-03e6d355caf9466aaacf8fae3d0bfa02", contenttype:"AssignmentRelationship"});
+
+																					
+																			
+																									dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-55804c2f415d49d3976eaedbd6d90495", contenttype:"CompositionRelationship"});
+
+																											dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-6e7debfb504544aebd58500644dcc25b", contenttype:"CompositionRelationship"});
+
+																													dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-e84507229a1b4b4383bf185037273000", contenttype:"CompositionRelationship"});
+
+																															dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-8877ef3b813e484d8a44ddf28ef9daa8", contenttype:"ServingRelationship"});
+
+																							
+																					
+																			
+																									dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-dfce6cab95694418968184dd4e089f73", contenttype:"CompositionRelationship"});
+																									dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-28ea39ed089741589bdba272efb2f326", contenttype:"CompositionRelationship"});
+																									dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-05bae7123fc84bf28b3acc6ebb46761d", contenttype:"CompositionRelationship"});
+																									dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-aa797dd5175941ce87dcb681f982b701", contenttype:"CompositionRelationship"});
+																									dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-0d84a751241b4575b60f0dd6044997ae", contenttype:"CompositionRelationship"});
+																									dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-e416bbff94294e84b715f03cb326a0bf", contenttype:"CompositionRelationship"});
+
+																											dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-9cbd7e79cc874c65bb0a383cc090dac9", contenttype:"ServingRelationship"});
+																											dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-c7f473bac3994654be38010485344be5", contenttype:"RealizationRelationship"});
+
+																											dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-1563edfe126d4df39b9a19553146c550", contenttype:"ServingRelationship"});
+																											dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-c0e819e0574e465bbae611ec8617fdae", contenttype:"RealizationRelationship"});
+
+																											dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-2fd8ce84a63048da9f68704ded9a17e2", contenttype:"CompositionRelationship"});
+																											dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-7bb239a51a684b48b5cb5bedc4ff8f29", contenttype:"RealizationRelationship"});
+
+																			
+																									dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-220a396d4a27459384d0dd1d7932868d", contenttype:"CompositionRelationship"});
+																									dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-b2c271647ec74a46921b432b8e5d05f2", contenttype:"CompositionRelationship"});
+																									dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-93297eb6567d4fa99e9bcf8b904cc3a6", contenttype:"CompositionRelationship"});
+																									dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-d0e0906f512848049e431153e474fc65", contenttype:"CompositionRelationship"});
+																									dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-c393138091274714bf09a94eb8e4101a", contenttype:"CompositionRelationship"});
+
+																											dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-a1e9a893bfa74a21a58aeebe768c9d92", contenttype:"ServingRelationship"});
+																											dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-2a280d971ed94ea48cd899de38a580b6", contenttype:"RealizationRelationship"});
+																											dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-ee8e21f92bd94767b1de85d4e80facfa", contenttype:"AccessRelationship"});
+
+																											dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-56b950f3b4f44432baa22590dfbf90be", contenttype:"RealizationRelationship"});
+																											dataViewsContent.push({viewid:"id-2c8b87965d094f2fae338942cc9d7bbe", contentid:"id-e19bf9b106864b9db545bb56544fd71d", contenttype:"CompositionRelationship"});
+
+																			
+																	
+															
+													
+													
+
+
+									dataFoldersContent.push({folderid:"e83e89d5-0883-4ad8-a2b4-8da2913306b2", contentid:"id-d90de47f8c284f788990fbd4cb755151", contenttype:"Folder"});
+									dataFolders.push({id:"id-d90de47f8c284f788990fbd4cb755151", type:"Folder", name:decodeURL("3.+STEPS"), documentation:decodeURL("")});
+										dataFoldersContent.push({folderid:"id-d90de47f8c284f788990fbd4cb755151", contentid:"id-ff9c29c5c06a40a0803dc55eb31893ed", contenttype:"Folder"});
+										dataFolders.push({id:"id-ff9c29c5c06a40a0803dc55eb31893ed", type:"Folder", name:decodeURL("3.1.+STEP-N"), documentation:decodeURL("")});
+											dataFoldersContent.push({folderid:"id-ff9c29c5c06a40a0803dc55eb31893ed", contentid:"id-99bdd290c65a420a80907849c40eee6d", contenttype:"ArchimateDiagramModel"});
+												dataViews.push({id:"id-99bdd290c65a420a80907849c40eee6d", type:"ArchimateDiagramModel", name:decodeURL("DDEF+-+SBB-AM+-+435345+-+Operational+Gateway+Innovation+Center+-+STEP+N"), documentation:decodeURL("Diagrama+que+muestra+las+interfaces+P%C3%BAblicas+y+las+capacidades+funcionales+del+TRANSITORIO+1")});
+											dataFoldersContent.push({folderid:"id-ff9c29c5c06a40a0803dc55eb31893ed", contentid:"id-13676327cc6e4ab38c0014a11c35bd1d", contenttype:"ArchimateDiagramModel"});
+												dataViews.push({id:"id-13676327cc6e4ab38c0014a11c35bd1d", type:"ArchimateDiagramModel", name:decodeURL("DCOM+-+SBB-AM+-+435345+-+Operational+Gateway+Innovation+Center+-+STEP+N"), documentation:decodeURL("Diagrama+que+muestra+de+manera+detallada+todos+los+componentes+que+trabajan+en+el+Building+Block+y+permiten+generar+sus+capacidades+de+negocio+en+el+TRANSITORIO+1.")});
+											dataFoldersContent.push({folderid:"id-ff9c29c5c06a40a0803dc55eb31893ed", contentid:"id-d062a706a8dd478da28c8a69845bbce7", contenttype:"ArchimateDiagramModel"});
+												dataViews.push({id:"id-d062a706a8dd478da28c8a69845bbce7", type:"ArchimateDiagramModel", name:decodeURL("DECO+-+SBB-AM+-+435345+-+Operational+Gateway+Innovation+Center+-+STEP+N"), documentation:decodeURL("Diagrama+que+muestra+la+relaci%C3%B3n+entre+Buildings+Blocks+tanto+su+dependencia+como+su+consumo+en+el+TRANSITORIO+1")});
+
+
+
+
+
+
+
+
+						    alasql('CREATE TABLE Elements');
+						    alasql('CREATE TABLE Properties');
+						    alasql('CREATE TABLE Relationships');
+						    alasql('CREATE TABLE Views');
+						    alasql('CREATE TABLE ViewsContent');
+						    alasql('CREATE TABLE Folders');
+						    alasql('CREATE TABLE FoldersContent');
+
+						    alasql.tables.Elements.data = dataElements;
+						    alasql.tables.Properties.data = dataProperties;
+						    alasql.tables.Relationships.data = dataRelationships;
+						    alasql.tables.Views.data = dataViews;
+						    alasql.tables.ViewsContent.data = dataViewsContent;
+						    alasql.tables.Folders.data = dataFolders;
+						    alasql.tables.FoldersContent.data = dataFoldersContent;
+						</script> 
+						</div>
+			  </div>
+			</div>
+		</div>
+	</div>
+	<script type="text/javascript">imageMapResize();</script>
+</body>
+</html>
